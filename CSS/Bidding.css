@@ -1,0 +1,116 @@
+/* ===== Base Styles ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 70px 0 80px; /* 70px top for navbar, 80px bottom for footer */
+  background-image: url(/images/bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: sans-serif;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: -1;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  width: 100%;
+  padding: 15px 30px;
+  background-color: #1a1d2b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== Main Content Container ===== */
+.reports-container {
+  max-width: 95%;
+  margin: 20px auto;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  /* Remove fixed height to allow natural expansion */
+}
+
+/* ===== Table Container ===== */
+.reports-table-container {
+  overflow-x: auto; /* Keep horizontal scrolling if needed */
+  /* Remove max-height to disable vertical scrolling */
+  margin-bottom: 20px;
+}
+
+/* ===== Table Styles ===== */
+#reportsTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+#reportsTable th, #reportsTable td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+#reportsTable th {
+  background-color: #3498db;
+  color: white;
+  position: sticky;
+  top: 70px; /* Match navbar height */
+}
+
+#reportsTable tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Footer Styles */
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #1a1d2b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  height: 60px;
+  z-index: 50;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  body {
+    padding: 70px 0 70px;
+  }
+  
+  .reports-container {
+    padding: 15px;
+  }
+  
+  #reportsTable th, #reportsTable td {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  
+  #reportsTable th {
+    top: 70px; /* Match navbar height on mobile */
+  }
+}

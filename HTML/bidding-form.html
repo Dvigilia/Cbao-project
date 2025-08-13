@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bidding Form</title>
+    <link rel="stylesheet" href="/CSS/form.css">
+    <script type="importmap">
+        {
+        "imports": {
+            "firebase/app": "https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js",
+            "firebase/firestore": "https://www.gstatic.com/firebasejs/10.11.1/firebase-firestore.js"
+        }
+        }
+    </script>
+
+    <script type="module" src="/javascript/bidding.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo-container">
+      <img src="/Img/CBAO logo.jpg" alt="CBAO Logo" class="logo"/>
+      <span class="logo-text">City Buildings & Architecture Office</span>
+    </div>
+    <nav class="nav-links">
+      <a href="/Auth&Firebase/dashboard.html">Home<i class="fa fa-home"></i></a>
+      <a href="/HTML/profile.html">Profile <i class="fa fa-address-card"></i></a>
+      <a href="https://new.baguio.gov.ph/city-building-and-architecture-office/about">About Us <i class="fa fa-users"></i></a>
+      <a href="/Auth&Firebase/LoginSignup.html">Logout <i class="fa fa-sign-out"></i></a>
+    </nav>
+  </header>
+    <div class="head">
+        <h1>SUBMISSION FORM</h1>
+
+    </div>
+<form id="form">
+
+  <div class="field">
+    <label class="label">Project ID Number</label>
+  </div>
+  <div class="control">
+    <input class="input" name="projectIdNumber" type="text" placeholder="Project ID Number">
+  </div>
+
+  <div class="field">
+    <label class="label">Number</label>
+  </div>
+  <div class="control">
+    <input class="input" name="no" type="text" placeholder="Number">
+  </div>
+
+  <div class="field">
+    <label class="label">Project Title</label>
+  </div>
+  <div class="control">
+    <input class="input" name="projectTitle" type="text" placeholder="Project Title">
+  </div>
+
+  <div class="field">
+    <label class="label">Location Barangay Office</label>
+  </div>
+  <div class="control">
+    <input class="input" name="locationBarangayOffice" type="text" placeholder="Location Barangay Office">
+  </div>
+
+  <div class="field">
+    <label class="label">Project in Charge</label>
+  </div>
+  <div class="control">
+    <input class="input" name="inCharge" type="text" placeholder="Project in Charge">
+  </div>
+
+  <div class="field">
+    <label class="label">Source of Funds</label>
+  </div>
+  <div class="control">
+    <input class="input" name="sourceOfFunds" type="text" placeholder="Source of Funds">
+  </div>
+
+  <div class="field">
+    <label class="label">ABC</label>
+  </div>
+  <div class="control">
+    <input class="input" name="abc" type="text" placeholder="ABC">
+  </div>
+
+  <div class="field">
+    <label class="label">Project Duration as Per POW</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="projectDurationAsPerPow" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">Date Endorsed to BAC City Hall</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="dateEndorsedToBACCityHall" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">Date Endorsed to BAC Barangay</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="dateIndorsedToBacBarangay" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">Date Endorsed to Office Barangay</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="dateIndorsedToOfficeBarangay" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">Remarks</label>
+  </div>
+  <div class="control">
+    <input class="input" name="remarks" type="text" placeholder="Remarks">
+  </div>
+
+  <div class="field">
+    <label class="label">Office Feedback Date</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="officeFeedbackDate" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">Feedback Duration</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="feedbackDuration" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">NOA Twg Requirements Receive Date</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="noaTwgRequirementsReceiveDate" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">NOA Document Date</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="noaDocumentDate" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">Project Awarded to</label>
+  </div>
+  <div class="control">
+    <input class="input" name="projectAwardedTo" type="text" placeholder="Project Awarded to">
+  </div>
+
+  <div class="field">
+    <label class="label">BAC Processes Duration</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="bacProcessesDuration" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">Date of Notice to Proceed</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="dateOfNoticeToProceed" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">NTP Processes Duration</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="ntpProcessesDuration" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">Start Date</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="startDate" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">End Date</label>
+  </div>
+  <div class="control">
+    <input type="date" id="start" name="endDate" min="01-03-2025" value="01-05-2025" />
+  </div>
+
+  <div class="field">
+    <label class="label">Cabinet Number</label>
+  </div>
+  <div class="control">
+    <input class="input" name="cabinetNumber" type="text" placeholder="Cabinet Number">
+  </div>
+
+  <div class="field">
+    <label class="label">Drawer Number</label>
+  </div>
+  <div class="control">
+    <input class="input" name="drawerNumber" type="text" placeholder="Drawer Number">
+  </div>
+
+  <div class="field">
+    <label class="label">Folder Code</label>
+  </div>
+  <div class="control">
+    <input class="input" name="folderCode" type="text" placeholder="Folder Code">
+  </div>
+
+  <div class="field">
+    <label class="label">Project Stage Phase Status</label>
+  </div>
+  <div class="control">
+    <input class="input" name="projectStagePhaseStatus" type="text" placeholder="Project Stage Phase Status">
+  </div>
+
+  <button type="submit" class="button">Save</button>
+  <script type="module">
+  import { initializeApp } from "firebase/app";
+  import { getFirestore, doc, getDoc, setDoc } from "firebase/firestore";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyA_fcBYUgy8E7u6j-zp_wbaRzH3TBQZ04w",
+    authDomain: "program-of-work-stage.firebaseapp.com",
+    projectId: "program-of-work-stage",
+    storageBucket: "program-of-work-stage.appspot.com",
+    messagingSenderId: "541617325107",
+    appId: "1:541617325107:web:213eb242c362f2c53a8f46"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  document.addEventListener("DOMContentLoaded", async () => {
+    const urlParams = new URLSearchParams(window.location.search);
+    const id = urlParams.get('id');
+    const form = document.getElementById('form');
+    
+    // If editing an existing record
+    if (id) {
+      try {
+        const docRef = doc(db, "powRecords", id);
+        const docSnap = await getDoc(docRef);
+        
+        if (docSnap.exists()) {
+          const data = docSnap.data();
+          // Populate form fields
+          Object.keys(data).forEach(key => {
+            const input = form.querySelector(`[name="${key}"]`);
+            if (input) {
+              input.value = data[key] || '';
+            }
+          });
+        }
+      } catch (error) {
+        console.error("Error loading document:", error);
+        alert("Error loading record data");
+      }
+    }
+
+    // Handle form submission
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      const formData = new FormData(form);
+      const data = Object.fromEntries(formData.entries());
+      
+      try {
+        if (id) {
+          // Update existing record
+          await setDoc(doc(db, "powRecords", id), data, { merge: true });
+          alert("Record updated successfully!");
+        } else {
+          // Create new record (if you want this functionality)
+          await addDoc(collection(db, "powRecords"), data);
+          alert("Record created successfully!");
+        }
+        window.location.href = "/HTML/bidding.html";
+      } catch (error) {
+        console.error("Error saving document:", error);
+        alert("Error saving record");
+      }
+    });
+  });
+</script>
+</form>
+</body>
+</html>

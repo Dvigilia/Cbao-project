@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ongoing Projects Form</title>
+    <link rel="stylesheet" href="/CSS/form.css">
+    <script type="importmap">
+        {
+        "imports": {
+            "firebase/app": "https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js",
+            "firebase/firestore": "https://www.gstatic.com/firebasejs/10.11.1/firebase-firestore.js"
+        }
+        }
+    </script>
+
+    <script type="module" src="/javascript/bidding.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo-container">
+      <img src="/Img/CBAO logo.jpg" alt="CBAO Logo" class="logo"/>
+      <span class="logo-text">City Buildings & Architecture Office</span>
+    </div>
+    <nav class="nav-links">
+      <a href="/Auth&Firebase/dashboard.html">Home<i class="fa fa-home"></i></a>
+      <a href="/HTML/profile.html">Profile <i class="fa fa-address-card"></i></a>
+      <a href="https://new.baguio.gov.ph/city-building-and-architecture-office/about">About Us <i class="fa fa-users"></i></a>
+      <a href="/Auth&Firebase/LoginSignup.html">Logout <i class="fa fa-sign-out"></i></a>
+    </nav>
+  </header>
+    <div class="head">
+        <h1>SUBMISSION FORM</h1>
+
+    </div>
+<form id="form">
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Update Template</title>
+</head>
+<body>
+
+  <table>
+    <tr>
+      <th colspan="4" class="header">ON-GOING - REGULAR WEEKLY UPDATE FIELDS</th>
+    </tr>
+    <tr>
+      <td>
+        <label for="contract-time-extension">Contract Time Extension Order</label>
+        <select id="contract-time-extension">
+          <option value="">Select</option>
+          <option value="">CTE 1</option>
+          <option value="">CTE 2</option>
+          <option value="">CTE 3</option>
+          <option value="">CTE 4</option>
+          <option value="">CTE 5</option>
+          <option value="">CTE 6</option>
+        </select>
+      </td>
+      <td>
+        <label for="date-data-1">Date Data</label>
+        <input type="date" id="date-data-1">
+      </td>
+      <td>
+        <label for="num-days-1"># of Days</label>
+        <input type="number" id="num-days-1">
+      </td>
+      <td>
+        <label for="variation-order">Variation Order</label>
+        <select id="variation-order">
+          <option value="">Select</option>
+          <option value="">VAR 1</option>
+          <option value="">VAR 2</option>
+          <option value="">VAR 3</option>
+          <option value="">VAR 4</option>
+          <option value="">VAR 5</option>
+          <option value="">VAR 6</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <label for="work-suspension-order">Work Suspension Order</label>
+        <select id="work-suspension-order">
+          <option value="">Select</option>
+          <option value="">WSO 1</option>
+          <option value="">WSO 2</option>
+          <option value="">WSO 3</option>
+          <option value="">WSO 4</option>
+          <option value="">WSO 5</option>
+          <option value="">WSO 6</option>
+          <option value="">WSO 7</option>
+          <option value="">WSO 8</option>
+          <option value="">WSO 9</option>
+          <option value="">WSO 10</option>
+          <option value="">WSO 11</option>
+          <option value="">WSO 12</option>
+        </select>
+      </td>
+      <td>
+        <label for="date-data-2">Date Data</label>
+        <input type="date" id="date-data-2">
+      </td>
+      <td colspan="2">
+        <label for="work-resumption-order">Work Resumption Order</label>
+        <select id="work-resumption-order">
+          <option value="">Select</option>
+          <option value="">WRO 1</option>
+          <option value="">WRO 2</option>
+          <option value="">WRO 3</option>
+          <option value="">WRO 4</option>
+          <option value="">WRO 5</option>
+          <option value="">WRO 6</option>
+          <option value="">WRO 7</option>
+          <option value="">WRO 8</option>
+          <option value="">WRO 9</option>
+          <option value="">WRO 10</option>
+          <option value="">WRO 11</option>
+          <option value="">WRO 12</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <label for="planned-percentage">Planned Percentage Weekly Work Accomplishment</label>
+        <input type="text" id="planned-percentage">
+      </td>
+      <td>
+        <label for="week-number-date">Week Number and Date Coverage</label>
+        <table border="1">
+          <tr>
+            <td colspan="2">
+              <input type="text" id="planned-percentage" placeholder="e.g., 80%">
+              <br><br>
+              <label for="yearInput">Select Year:</label>
+              <input type="number" id="yearInput" value="2025" min="1900" max="2100">
+      
+              <br><br>
+      
+              <label for="weekSelect">Select Week:</label>
+              <select id="weekSelect"></select>
+            </td>
+          </tr>
+        </table>
+      
+        <script src="/javascript/planned percentage"></script>
+      </td>
+      <td>
+        <label for="actual-percentage">Actual Percentage Weekly Work Accomplishment</label>
+        <input type="text" id="actual-percentage">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <label for="project-weekly-status">Project Weekly Implementation Status</label>
+        <select id="project-weekly-status">
+          <option value="">Select</option>
+          <option value="">Significantly Ahead of Schedule</option>
+          <option value="">Moderately Ahead of Schedule</option>
+          <option value="">On Schedule</option>
+          <option value="">Behind Schedule</option>
+          <option value="">Moderately Behind Schedule</option>
+          <option value="">Significantly Behind Schedule</option>
+        </select>
+      </td>
+      <td>
+        <label for="week-number">Week Number</label>
+        <select id="statusSelect">
+          <option value="">Select a week</option>
+          <option>Week 1 Schedule Status</option>
+          <option>Week 2 Schedule Status</option>
+          <option>Week 3 Schedule Status</option>
+          <option>Week 4 Schedule Status</option>
+          <option>Week 5 Schedule Status</option>
+          <option>Week 6 Schedule Status</option>
+          <option>Week 7 Schedule Status</option>
+          <option>Week 8 Schedule Status</option>
+          <option>Week 9 Schedule Status</option>
+          <option>Week 10 Schedule Status</option>
+          <option>Week 11 Schedule Status</option>
+          <option>Week 12 Schedule Status</option>
+          <option>Week 13 Schedule Status</option>
+          <option>Week 14 Schedule Status</option>
+          <option>Week 15 Schedule Status</option>
+          <option>Week 16 Schedule Status</option>
+          <option>Week 17 Schedule Status</option>
+          <option>Week 18 Schedule Status</option>
+          <option>Week 19 Schedule Status</option>
+          <option>Week 20 Schedule Status</option>
+          <option>Week 21 Schedule Status</option>
+          <option>Week 22 Schedule Status</option>
+          <option>Week 23 Schedule Status</option>
+          <option>Week 24 Schedule Status</option>
+          <option>Week 25 Schedule Status</option>
+          <option>Week 26 Schedule Status</option>
+          <option>Week 27 Schedule Status</option>
+          <option>Week 28 Schedule Status</option>
+          <option>Week 29 Schedule Status</option>
+          <option>Week 30 Schedule Status</option>
+          <option>Week 31 Schedule Status</option>
+          <option>Week 32 Schedule Status</option>
+          <option>Week 33 Schedule Status</option>
+          <option>Week 34 Schedule Status</option>
+          <option>Week 35 Schedule Status</option>
+          <option>Week 36 Schedule Status</option>
+          <option>Week 37 Schedule Status</option>
+          <option>Week 38 Schedule Status</option>
+          <option>Week 39 Schedule Status</option>
+          <option>Week 40 Schedule Status</option>
+          <option>Week 41 Schedule Status</option>
+          <option>Week 42 Schedule Status</option>
+          <option>Week 43 Schedule Status</option>
+          <option>Week 44 Schedule Status</option>
+          <option>Week 45 Schedule Status</option>
+          <option>Week 46 Schedule Status</option>
+          <option>Week 47 Schedule Status</option>
+          <option>Week 48 Schedule Status</option>
+          <option>Week 49 Schedule Status</option>
+          <option>Week 50 Schedule Status</option>
+          <option>Week 51 Schedule Status</option>
+          <option>Week 52 Schedule Status</option>
+        </select>
+      </td>
+      <td colspan="2">
+        <label for="icu-stage-notice">ICU Stage Notice</label>
+        <select id="icu-stage-notice">
+          <option value="">Select</option>
+          <option value="">ICU 1</option>
+          <option value="">ICU 2</option>
+          <option value="">ICU 3</option>
+          <option value="">ICU 4</option>
+          <option value="">ICU 5</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="4">
+        <label for="early-warning-notice">Early Warning Notice</label>
+        <select id="early-warning-notice">
+          <option value="">Select</option>
+          <option value="">EWN 1</option>
+          <option value="">EWN 2</option>
+          <option value="">EWN 3</option>
+          <option value="">EWN 4</option>
+          <option value="">EWN 5</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <label for="terminal-stage-notice">Terminal Stage Notice</label>
+        <select id="terminal-stage-notice">
+          <option value="">Select</option>
+          <option value="">TSN 1</option>
+          <option value="">TSN 2</option>
+          <option value="">TSN 3</option>
+          <option value="">TSN 4</option>
+          <option value="">TSN 5</option>
+        </select>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Legal Notices Section -->
+  <div class="container">
+    <h2>ON-GOING ENTRY FIELDS - NOTICES IN OBSERVANCE OF LEGAL PROCESS AND PROCEDURES</h2>
+    <div class="form-columns">
+      <!-- Left Column -->
+      <div class="column">
+        <label class="label">Motion for Reconsideration - A:</label>
+        <input type="text" />
+
+        <label class="label">Decision to Terminate Project Notice:</label>
+        <input type="text" />
+
+        <label class="label">Decision Not to Terminate Notice:</label>
+        <input type="text" />
+
+        <label class="label">Notice to Blacklist:</label>
+        <input type="text" />
+
+        <label class="label">Motion for Reconsideration - B:</label>
+        <input type="text" />
+
+        <label class="label">Decision to Blacklist:</label>
+        <input type="text" />
+
+        <label class="label">Decision Not to Blacklist Notice:</label>
+        <input type="text" />
+      </div>
+
+      <!-- Right Column -->
+      <div class="column">
+        <label class="label">Notice to Rescind Contract:</label>
+        <input type="text" />
+
+        <label class="label">Motion for Reconsideration - C:</label>
+        <input type="text" />
+
+        <label class="label">Decision to Rescind Notice:</label>
+        <input type="text" />
+
+        <label class="label">Decision Not to Rescind Notice:</label>
+        <input type="text" />
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+  <button type="submit" class="button">Save</button>
+  <script type="module">
+  import { initializeApp } from "firebase/app";
+  import { getFirestore, doc, getDoc, setDoc } from "firebase/firestore";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyA_fcBYUgy8E7u6j-zp_wbaRzH3TBQZ04w",
+    authDomain: "program-of-work-stage.firebaseapp.com",
+    projectId: "program-of-work-stage",
+    storageBucket: "program-of-work-stage.appspot.com",
+    messagingSenderId: "541617325107",
+    appId: "1:541617325107:web:213eb242c362f2c53a8f46"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  document.addEventListener("DOMContentLoaded", async () => {
+    const urlParams = new URLSearchParams(window.location.search);
+    const id = urlParams.get('id');
+    const form = document.getElementById('form');
+    
+    // If editing an existing record
+    if (id) {
+      try {
+        const docRef = doc(db, "powRecords", id);
+        const docSnap = await getDoc(docRef);
+        
+        if (docSnap.exists()) {
+          const data = docSnap.data();
+          // Populate form fields
+          Object.keys(data).forEach(key => {
+            const input = form.querySelector(`[name="${key}"]`);
+            if (input) {
+              input.value = data[key] || '';
+            }
+          });
+        }
+      } catch (error) {
+        console.error("Error loading document:", error);
+        alert("Error loading record data");
+      }
+    }
+
+    // Handle form submission
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      const formData = new FormData(form);
+      const data = Object.fromEntries(formData.entries());
+      
+      try {
+        if (id) {
+          // Update existing record
+          await setDoc(doc(db, "powRecords", id), data, { merge: true });
+          alert("Record updated successfully!");
+        } else {
+          // Create new record (if you want this functionality)
+          await addDoc(collection(db, "powRecords"), data);
+          alert("Record created successfully!");
+        }
+        window.location.href = "/HTML/bidding.html";
+      } catch (error) {
+        console.error("Error saving document:", error);
+        alert("Error saving record");
+      }
+    });
+  });
+</script>
+</form>
+</body>
+</html>
